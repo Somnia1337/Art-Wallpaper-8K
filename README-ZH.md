@@ -1,33 +1,33 @@
 [English](README.md) | 中文
 
-# [艺术映像](https://github.com/Somnia1337/Art-Wallpaper)
+# [艺术映像-8K](https://github.com/Somnia1337/Art-Wallpaper-8K)
 
 我的 **艺术二创** 作品，提供 **8K 超高清（7680 \* 4320）** 分辨率。
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/preview-Painting-and-Photography.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/preview-Painting-and-Photography.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/preview-Minecraft.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/preview-Minecraft.png?raw=true" width="1920px">
 </div>
 
 ## 作品
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Painting-Sharp.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Painting-Sharp.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Photography-Sharp.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Photography-Sharp.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Painting-Blurred.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Painting-Blurred.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Minecraft.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Minecraft.png?raw=true" width="1920px">
 </div>
 
 ## 原作品

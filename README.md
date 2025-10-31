@@ -1,33 +1,33 @@
 English | [中文](README-ZH.md)
 
-# [Art-Wallpaper](https://github.com/Somnia1337/Art-Wallpaper)
+# [Art-Wallpaper-8K](https://github.com/Somnia1337/Art-Wallpaper-8K)
 
 My personal collection of **recreations of aesthetic artworks**, in **8K Ultra HD (7680 \* 4320)**.
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/preview-Painting-and-Photography.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/preview-Painting-and-Photography.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/preview-Minecraft.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/preview-Minecraft.png?raw=true" width="1920px">
 </div>
 
 ## Collection
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Painting-Sharp.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Painting-Sharp.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Photography-Sharp.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Photography-Sharp.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Painting-Blurred.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Painting-Blurred.png?raw=true" width="1920px">
 </div>
 
 <div align=center>
-  <img src="https://github.com/Somnia1337/Art-Wallpaper/blob/main/preview/detail-Minecraft.png?raw=true" width="1920px">
+  <img src="https://github.com/Somnia1337/Art-Wallpaper-8K/blob/main/preview/detail-Minecraft.png?raw=true" width="1920px">
 </div>
 
 ## Original Artwork
